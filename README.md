@@ -43,8 +43,6 @@ JavaScript
 📷 Prints da aplicação mostrando funcionalidades
 
 
------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-
 **1. Adicionando Participantes**
 
 A interface permite adicionar vários nomes, que são exibidos em tempo real.
