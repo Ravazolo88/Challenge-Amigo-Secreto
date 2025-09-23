@@ -4,7 +4,9 @@ Esta é uma aplicação web interativa para organizar sorteios de "Amigo Secreto
 
 Este Challenge faz parte do projeto proposto pelo ONE (Oracle Next Education) + Alura, do curso Iniciante em Programação.
 
+
 ✨ Funcionalidades
+
 ➕ Adicionar Nomes: Permite inserir o nome de um amigo em um campo de texto e adicioná-lo a uma lista visível.
 
 ✔️ Validação de Entrada: Impede a adição de nomes em branco ou nomes que já foram inseridos (ignorando diferenças de maiúsculas e minúsculas).
@@ -13,7 +15,9 @@ Este Challenge faz parte do projeto proposto pelo ONE (Oracle Next Education) + 
 
 🎲 Sorteio Aleatório: Sorteia um único nome da lista de participantes e exibe o resultado.
 
+
 🚀 Acesso ao Projeto
+
 Para executar o projeto localmente, siga estes passos:
 
 Faça o download ou clone este repositório.
