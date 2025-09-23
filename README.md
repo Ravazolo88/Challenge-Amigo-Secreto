@@ -4,6 +4,7 @@ Esta é uma aplicação web interativa para organizar sorteios de "Amigo Secreto
 
 Este Challenge faz parte do projeto proposto pelo ONE (Oracle Next Education) + Alura, do curso Iniciante em Programação.
 
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ✨ Funcionalidades
 
@@ -15,7 +16,7 @@ Este Challenge faz parte do projeto proposto pelo ONE (Oracle Next Education) + 
 
 🎲 Sorteio Aleatório: Sorteia um único nome da lista de participantes e exibe o resultado.
 
-
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
  
 🚀 Acesso ao Projeto
 
@@ -25,7 +26,7 @@ Faça o download ou clone este repositório.
 
 Abra o arquivo index.html em qualquer navegador web.
 
-
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 💻 Tecnologias Utilizadas
 
