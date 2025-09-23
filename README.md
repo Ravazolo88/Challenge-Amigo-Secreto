@@ -38,17 +38,12 @@ JavaScript
 
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
+
+
 📷 Prints da aplicação mostrando funcionalidades
 
-![Verificação se não foi escrito exatamente o mesmo nome (maiúsculas e minúsculas são consideradas iguais)](img_erroMesmoNome.jpg)
 
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-
-👨‍💻 Pessoa Desenvolvedora
-
-Pedro Ravazolo da Rosa - Ravazolo88 on github
-
-
 
 **1. Adicionando Participantes**
 
@@ -67,3 +62,10 @@ O sistema avisa o usuário caso ele tente adicionar um nome que já existe na li
 Com um clique, um nome é sorteado e o resultado é destacado na tela.
 
 ![Demonstração do sorteio de um amigo](assets/img_nomesSort.jpg)
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+👨‍💻 Pessoa Desenvolvedora
+
+Pedro Ravazolo da Rosa - Ravazolo88 on github
