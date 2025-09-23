@@ -47,3 +47,23 @@ JavaScript
 👨‍💻 Pessoa Desenvolvedora
 
 Pedro Ravazolo da Rosa - Ravazolo88 on github
+
+
+
+**1. Adicionando Participantes**
+
+A interface permite adicionar vários nomes, que são exibidos em tempo real.
+
+![Demonstração da adição de nomes](assets/img_nomesAdd.jpg)
+
+**2. Validação de Nomes Duplicados**
+
+O sistema avisa o usuário caso ele tente adicionar um nome que já existe na lista.
+
+![Demonstração do erro de nome duplicado](assets/img_erroMesmoNome.jpg)
+
+**3. Realizando o Sorteio**
+
+Com um clique, um nome é sorteado e o resultado é destacado na tela.
+
+![Demonstração do sorteio de um amigo](assets/img_nomesSort.jpg)
