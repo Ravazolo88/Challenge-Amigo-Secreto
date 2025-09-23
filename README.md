@@ -40,7 +40,7 @@ JavaScript
 
 📷 Prints da aplicação mostrando funcionalidades
 
-![Texto alternativo](caminho/para/imagem.png)
+![Verificação se não foi escrito exatamente o mesmo nome (maiúsculas e minúsculas são consideradas iguais)](img_erroMesmoNome.jpg)
 
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
