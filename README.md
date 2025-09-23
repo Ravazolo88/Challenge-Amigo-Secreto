@@ -1,4 +1,5 @@
 🎁 Amigo Secreto -  Descrição do Projeto
+
 Esta é uma aplicação web interativa para organizar sorteios de "Amigo Secreto". O projeto permite que os usuários adicionem os nomes dos participantes a uma lista e, em seguida, realizem um sorteio para selecionar um nome aleatoriamente.
 
 Este Challenge faz parte do projeto proposto pelo ONE (Oracle Next Education) + Alura, do curso Iniciante em Programação.
